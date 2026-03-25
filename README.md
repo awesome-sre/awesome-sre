@@ -18,6 +18,7 @@ If you see an entry that is no longer maintained or is not a good fit, please su
     - [Monitoring](#monitoring)
     - [Orchestration](#orchestration)
     - [Storage](#storage)
+    - [Terminal](#terminal)
     - [Testing](#testing)
 
     - [Resources](#resources)
@@ -66,6 +67,12 @@ If you see an entry that is no longer maintained or is not a good fit, please su
 ## Orchestration
 
 *Orchestration Tools and Services*
+
+## Terminal
+
+*Terminal emulators and SSH clients*
+
+* [Yaw](https://yaw.sh) - Cross-platform terminal with built-in SSH client, connection manager, database clients, and file editor.
 
 ## Testing
 
