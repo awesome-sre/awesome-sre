@@ -61,6 +61,7 @@ If you see an entry that is no longer maintained or is not a good fit, please su
 *Tools and systems for monitoring and instrumentation of services.*
 
 * [Prometheus](https://prometheus.io)
+* [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard for real-time SRE observability and AI-guided operations. CNCF Sandbox project.
 
 
 ## Orchestration
